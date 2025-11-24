@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script defer src="index.js"></script>
+    <title>Matrix Calculator</title>
+</head>
+<body>
+    <h1>MATRIX CALCULATOR</h1>
+    <div id="matrix-container">
+        <div class="matrix-A">
+            <h2>Matriz A</h2>
+        <div class="first-matrix">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+        </div>
+        </div>
+
+        <select name="" id="operator-container">
+            <option value="+">+</option>
+            <option value="-" >-</option>
+            <option value="x">x</option>
+        </select>
+
+        <div class="matrix-B">
+            <h2>Matriz B</h2>
+        <div class="second-matrix">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+            <input type="text">
+        </div>
+        </div>
+
+        <h2 id="equal-symbol">=</h2>
+
+        <div class="matrix-C">
+            <h2>Matriz C</h2>
+        <div class="result-matrix">
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+            <input type="text" disabled>
+        </div>
+        </div>
+    </div>
+
+    <div class="container-btn">
+        <button id="matrix-A-cleaner">
+            <h2>Matriz A</h2>
+            <ion-icon name="trash-outline" class="clean-A"></ion-icon>
+        </button>
+        <button id="calculate-btn">Calcular</button>
+        <button id="matrix-B-cleaner">
+            <h2>Matriz B</h2>
+            <ion-icon name="trash-outline" class="clean-B"></ion-icon>
+        </button>
+    </div>  
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>

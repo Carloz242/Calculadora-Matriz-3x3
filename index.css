@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+}
+
+body{
+    background-color: white;
+}
+
+h1{
+    font-size: 3rem;
+    text-align: center;
+    margin: 60px auto;
+}
+
+#matrix-container{
+    background-color: rgb(18, 192, 201);
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 35px 40px;
+    width: 70vw;
+    margin: 0 auto 40px auto;
+    border-radius: 10px;
+    box-shadow: 2px 2px 5px 2px rgb(97, 97, 97);
+    gap: 20px;
+}
+
+.matrix-A, .matrix-B, .matrix-C {
+    color: white;
+    text-align: center;
+    font-size: 1.3rem;
+    text-transform: uppercase;
+}
+
+.first-matrix, .second-matrix, .result-matrix{
+    display: grid;
+    grid-template-columns: repeat(3, 80px);
+    grid-template-rows: repeat(3, 50px);
+    margin: 15px 0;
+    gap: 8px;
+}
+
+#operator-container{
+    height: 60px;
+    width: 60px;
+    align-self: center;
+    text-align: center;
+    margin-top: 45px;
+    font-size: 2rem; 
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+}
+
+#equal-symbol{
+    align-self: center;
+    color: white;
+    font-size: 6rem;
+    margin-top: 40px;
+}
+
+input{
+    background-color: white;
+    text-align: center;
+    border: 1.5px solid black;
+    font-size: 1.6rem;
+}
+
+#calculate-btn{
+    height: 60px;
+    width: 150px;
+    font-size: 1.8rem;
+    cursor: pointer;
+    background-color: rgb(228, 74, 8);
+    border-radius: 5px;
+    color: white;
+}
+
+.container-btn {
+    display: flex;
+    justify-content: center;
+    width: 70vw;
+    margin: 50px auto;
+    gap: 40px;
+}
+
+#matrix-A-cleaner, #matrix-B-cleaner{
+    display: flex;
+    background-color: rgb(105, 25, 225);
+    color: white;
+    border-radius: 5px;
+    width: 150px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.clean-A, .clean-B {
+    font-size: 1.5rem;
+    padding-left: 8px;
+}
+
+#calculate-btn:hover {
+    background-color: rgb(210, 68, 7);
+}
+
+#matrix-A-cleaner:hover, #matrix-B-cleaner:hover {
+    background-color: rgb(91, 24, 190);
+}
+
+@media (max-width: 1094px) {
+    #matrix-container {
+        justify-content: center;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 989px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    #matrix-container {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .matrix-A, .matrix-B, .matrix-C, #equal-symbol {
+        margin: 0 auto;
+    }
+
+    #operator-container {
+        margin: 20px;
+    }
+}
+
+@media (max-width: 685px) {
+    .container-btn{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #matrix-A-cleaner, #matrix-B-cleaner, #calculate-btn{
+        height: 60px;
+        width: 180px;
+    }
+
+    #calculate-btn{
+        order: -1;
+    }
+
+    #equal-symbol{
+        font-size: 5rem;
+    }
+}
+
+@media (max-width: 490px) {
+    #matrix-container {
+        min-width: 260px;
+    }
+    .first-matrix, .second-matrix, .result-matrix {
+        grid-template-columns: repeat(3, 55px);
+    }
+
+    input {
+        font-size: 1.2rem;
+    }
+}
